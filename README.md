@@ -20,9 +20,9 @@ A ideia é explorar como separar as responsabilidades da aplicação, mantendo a
 O projeto segue a organização inspirada em Arquitetura Hexagonal:
 
 src
-├── core/usuario/model # Entidades e regras de negócio (core da aplicação)
-├── core/usuario/service # Casos de uso que orquestram as entidades
-├── adapter # Implementações técnicas (ex: banco de dados, repositórios)
+- core/usuario/model # Entidades e regras de negócio (core da aplicação)
+- core/usuario/service # Casos de uso que orquestram as entidades
+- adapter # Implementações técnicas (ex: banco de dados, repositórios)
 
 
 Essa separação facilita:
