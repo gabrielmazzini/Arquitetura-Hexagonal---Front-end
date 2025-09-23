@@ -39,24 +39,26 @@ Clone o repositório:
 ```bash
 git clone https://github.com/gabrielmazzini/Arquitetura-Hexagonal---Front-end.git
 cd seu-repo
+```
 
-Instale as dependências:
-
+## Instale as dependências:
+```bash
 npm i
+```
 
-Configure o banco de dados PostgreSQL no arquivo .env (exemplo abaixo):
-
+## Configure o banco de dados PostgreSQL no arquivo .env (exemplo abaixo):
+```bash
 DATABASE_URL=postgres://usuario:senha@localhost:5432/hexagonal_db
+```
 
-
-▶️ Executando o Projeto
+## ▶️ Executando o Projeto
 
 Para rodar o projeto em ambiente de desenvolvimento:
-
+```bash
 npm run dev
+```
 
-
-🎯 Objetivo
+## 🎯 Objetivo
 
 Entender os fundamentos da Arquitetura Hexagonal.
 
@@ -65,7 +67,7 @@ Aplicar na prática a separação entre domínio e infraestrutura.
 Mostrar como o uso de ports (interfaces) e adapters (implementações) deixa o sistema mais flexível e de fácil manutenção.
 
 
-📖 Referências
+## 📖 Referências
 
 Leonandor Leitão - Curso: Domine a arquitetura limpa e hexagonal.
 
