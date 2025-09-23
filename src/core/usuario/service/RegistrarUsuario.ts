@@ -24,10 +24,8 @@ export default class RegistrarUsuario implements CasoDeUso<Usuario, void> {
             name: entrada.name,
             email: entrada.email,
             senha: senhaCripto
-        }
-
-        console.log(JSON.stringify(usuario));
-
+        };
+        
         await this.repositorioUsuario.inserir(usuario);
     }
 }
